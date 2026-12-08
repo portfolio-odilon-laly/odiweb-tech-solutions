@@ -1670,3 +1670,236 @@ section {
         animation-duration: 0.01ms !important;
     }
 }
+
+/* ==========================================
+   CORRECTION SECTION À PROPOS
+========================================== */
+
+.section-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 55px;
+}
+
+.section-label {
+    display: inline-block;
+    color: var(--secondary-color);
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.about-heading {
+    font-size: clamp(25px, 3vw, 36px);
+    margin-bottom: 22px;
+}
+
+.about-subtitle {
+    display: inline-block;
+    color: var(--secondary-color);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.about-text {
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+/* Conteneur de l'image */
+
+.about-visual {
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.about-image-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 380px;
+    height: 450px;
+    padding: 8px;
+    background: linear-gradient(
+        145deg,
+        var(--secondary-color),
+        var(--primary-color)
+    );
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+}
+
+.about-image-wrapper::before {
+    content: "";
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    top: -18px;
+    left: -18px;
+    border: 5px solid var(--gold-color);
+    border-radius: 20px;
+    z-index: 0;
+}
+
+.about-image-wrapper::after {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    right: -15px;
+    bottom: -15px;
+    background: var(--accent-color);
+    opacity: 0.2;
+    border-radius: 20px;
+    z-index: 0;
+}
+
+.about-image-wrapper .about-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 15px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Badge expérience */
+
+.about-experience {
+    position: absolute;
+    right: -25px;
+    bottom: 35px;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 18px 22px;
+    background: var(--white);
+    border-radius: 12px;
+    box-shadow: var(--shadow-hover);
+    text-align: center;
+}
+
+.experience-number {
+    color: var(--secondary-color);
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.experience-text {
+    color: var(--primary-color);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* Informations personnelles */
+
+.about-info-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    min-width: 0;
+}
+
+.info-label {
+    color: var(--gray);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.info-value {
+    color: var(--primary-color);
+    font-size: 14px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.info-value.availability {
+    color: #159947;
+}
+
+/* Tablettes */
+
+@media (max-width: 992px) {
+    .about-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .about-image-wrapper {
+        max-width: 320px;
+        height: 400px;
+    }
+}
+
+/* Téléphones */
+
+@media (max-width: 768px) {
+    .about {
+        padding: 65px 0;
+    }
+
+    .section-heading {
+        margin-bottom: 40px;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .about-visual {
+        padding: 15px;
+    }
+
+    .about-image-wrapper {
+        max-width: 320px;
+        height: 390px;
+    }
+
+    .about-experience {
+        right: -5px;
+        bottom: 20px;
+        padding: 13px 16px;
+    }
+
+    .about-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .about-heading {
+        font-size: 27px;
+    }
+
+    .about-infos {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .about-info-item {
+        padding: 13px;
+    }
+}
+
+/* Petits téléphones */
+
+@media (max-width: 380px) {
+    .about-image-wrapper {
+        height: 340px;
+    }
+
+    .about-infos {
+        grid-template-columns: 1fr;
+    }
+
+    .about-heading {
+        font-size: 24px;
+    }
+}
